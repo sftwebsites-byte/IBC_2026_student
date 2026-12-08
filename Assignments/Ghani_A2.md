@@ -1,7 +1,5 @@
 # Assignment 2: R and HPC
 
-*Practice solution for Problems 1 and 2. Problem 3 is omitted.*
-
 ## 1. Loaded Dice?
 
 ### A. Simulate sums of two fair dice
