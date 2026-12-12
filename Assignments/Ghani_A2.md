@@ -208,3 +208,26 @@ letter_grade <- function(grade) {
 grades$Letter_Grade <- sapply(grades$Final_Grade, letter_grade)
 head(grades)
 ```
+3. Parallelise
+
+A. Home directory
+
+I then accessed Tinkercliffs and made a new home directory.
+
+```bash
+
+cd /scratch/marquezlab/BIOL2214/
+
+mkdir Sahil_Ghani
+
+cd Sahil_Ghani
+
+cp ../download_clean_qc.sh ./
+
+```
+
+B. Edit script
+
+Using nano I opened up my script.
+
+```bash
